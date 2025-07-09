@@ -10,8 +10,6 @@
 
 - “Your nearest chemist”. ES>EN Life Sciences translation for Periódico Ideal, January 2010.
 
----
-
 ## Digital Media
 
 - [“Gameplay”](https://jesperjuul.net/text/gameplay_es/) – EN>ES translation of Jesper Juul’s [“Gameplay”](https://jesperjuul.net/text/gameplay/). May 2025.
@@ -30,13 +28,9 @@
 
 - [“‘La revolución será hashtaggeada‘: La cultura visual del movimiento Occupy“](http://henryjenkins.org/2013/11/transmedia-101-en-espangnol.html), EN>ES translation of Henry Jenkins’s “‘[The Revolution Will Be Hashtagged’: The Visual Culture of the Occupy Movement”](http://henryjenkins.org/2011/10/the_revolution_will_be_hashtag.html). November 2013.
 
----
-
 ## Literary Criticism
 
 - “[Introducción a An Epicure in the Terrible: A Centennial Anthology of Essays in Honor of H. P. Lovecraft](http://stjoshi.org/intro_epicure_es.html)“, EN>ES translation of S.T. Joshi’s [“Introduction to An Epicure in the Terrible: A Centennial Anthology of Essays in Honor of H. P. Lovecraft”](http://stjoshi.org/intro_epicure.html). January 2018.
-
----
 
 ## Technical translations
 
