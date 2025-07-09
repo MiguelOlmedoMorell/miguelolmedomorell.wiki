@@ -1,7 +1,6 @@
 # University Conferences
 
 - “[Un mito moderno del héroe legendario: el ascenso de Link a la divinidad](https://mythcriticism.com/programa-v/)” – Lecture given on the V Congreso Internacional de Mitocrítica, at the Universidad Complutense de Madrid.
-
 - [“The Myth of the Apocalypse: Why Do We Need the World to End?”](https://mythcriticism.com/programa-iv/) – Lecture given on the IV Congreso Internacional de Mitocrítica at the Universidad Complutense de Madrid.
 
 # Academic essays
