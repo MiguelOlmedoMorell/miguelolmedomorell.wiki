@@ -28,7 +28,8 @@ There is a number of factors you must consider when choosing the right platform:
 ## Confluence
 
 > “Confluence is a team workspace where knowledge and collaboration meet”.
-— [Get Started with Confluence – A Beginner’s Guide](https://www.atlassian.com/software/confluence/resources/guides/get-started/overview#about-confluence)
+>
+> — [Get Started with Confluence – A Beginner’s Guide](https://www.atlassian.com/software/confluence/resources/guides/get-started/overview#about-confluence)
 
 ### Pros
 
@@ -47,18 +48,18 @@ This allows significant control over who can view and edit spaces and documents.
 
 Confluence allows for integration with other Atlassian products:
 
-- Jira: For project management and issue tracking.
-- Trello: For task management and collaboration.
-- Bitbucket: For version control and code collaboration.
+- **Jira:** For project management and issue tracking.
+- **Trello:** For task management and collaboration.
+- **Bitbucket:** For version control and code collaboration.
 
 It also can integrate over 100 apps. Some of the most useful ones are:
 
-- Azure Single Sign-On: Using the [Microsoft Azure Active Directory single sign-on for Confluence plugin](https://www.microsoft.com/en-us/download/details.aspx?id=56503#:~:text=1%20version.-,Use%20your%20Microsoft%20Azure%20Active%20Directory%20account%20with%20Atlassian%20Confluence,uses%20SAML%202.0%20for%20federation.).
-- Microsoft Teams: For communication and collaboration.
-- Google Drive: For document storage and sharing.
-- Zoom: For video conferencing and meetings.
-- Salesforce: For customer relationship management.
-- Power Apps: Such as Quick Help Finder.
+- **Azure Single Sign-On:** Using the [Microsoft Azure Active Directory single sign-on for Confluence plugin](https://www.microsoft.com/en-us/download/details.aspx?id=56503#:~:text=1%20version.-,Use%20your%20Microsoft%20Azure%20Active%20Directory%20account%20with%20Atlassian%20Confluence,uses%20SAML%202.0%20for%20federation.).
+- **Microsoft Teams:** For communication and collaboration.
+- **Google Drive:** For document storage and sharing.
+- **Zoom:** For video conferences and meetings.
+- **Salesforce:** For customer relationship management.
+- **Power Apps:** Developed by Microsoft.
 
 **✅ Templates**
 
@@ -83,14 +84,14 @@ Confluence is the most complete knowledge base, with many more tools and functio
 
 Some of the most useful tools are:
 
-- Databases: These enable teams to store, connect, and organize data. With them, you can sort and filter fields, visualize as a board, and hide fields in a saved view.
-- Whiteboards: They are a visually interactive and collaborative tool that teams can use to brainstorm, visualize ideas, plan and prioritize work, and hold team meetings and activities in real-time using flowcharts, timelines, and maps.
-- Status and labels: Page status serves to visually indicate what stage a page is in (for instance: rough draft, work in progress, verified) and enhance search by filtering results. Labels serve as tags, enabling faster and easier searches for documentation on specific topics. Clicking or searching for a label displays all related pages.
-- Excerpts: Allows you to mark part of the content of a page as an Excerpt in order to reuse it in multiple pages. Once the content has been marked, you can edit the content in one place and have the changes reflected on all the pages that use the Excerpt macro to display it.
-- Automation tools: Confluence offers several automation features which can help reduce the amount of time spent on tasks:
-  - Atlassian Intelligence: Summarizes a page through its key details, corrects spelling and grammar, adjusts tone to professional, empathetic, casual, neutral, or educational, simplifies texts, generates content based on prompts, and enhances search with natural language.
-  - Smart Buttons: Users can click them to automatically perform actions. There are pre-defined smart buttons, but users can also create their own.
-  - Rules: Automates workflows written in an “if this, then that” format using triggers, conditions, branches, and actions.
+- **Databases:** These enable teams to store, connect, and organize data. With them, you can sort and filter fields, visualize as a board, and hide fields in a saved view.
+- **Whiteboards:** They are a visually interactive and collaborative tool that teams can use to brainstorm, visualize ideas, plan and prioritize work, and hold team meetings and activities in real-time using flowcharts, timelines, and maps.
+- **Status and labels:** Page status serves to visually indicate what stage a page is in (for instance: rough draft, work in progress, verified) and enhance search by filtering results. Labels serve as tags, enabling faster and easier searches for documentation on specific topics. Clicking or searching for a label displays all related pages.
+- **Excerpts:** Allows you to mark part of the content of a page as an Excerpt in order to reuse it in multiple pages. Once the content has been marked, you can edit the content in one place and have the changes reflected on all the pages that use the Excerpt macro to display it.
+- **Automation tools:** Confluence offers several automation features which can help reduce the amount of time spent on tasks:
+  - **Atlassian Intelligence:** Summarizes a page through its key details, corrects spelling and grammar, adjusts tone to professional, empathetic, casual, neutral, or educational, simplifies texts, generates content based on prompts, and enhances search with natural language.
+  - **Smart Buttons:** Users can click them to automatically perform actions. There are pre-defined smart buttons, but users can also create their own.
+  - **Rules:** Automates workflows written in an “if this, then that” format using triggers, conditions, branches, and actions.
 
 **✅ File storage**
 
@@ -127,6 +128,7 @@ The export function sometimes presents formatting issues in the resulting docume
 ## SharePoint
 
 > “Organizations use Microsoft SharePoint to create websites. You can use it as a secure place to store, organize, share, and access information from any device”.
+>
 > — [What is SharePoint? – Microsoft Support](https://support.microsoft.com/en-us/office/what-is-sharepoint-97b915e6-651b-43b2-827d-fb25777f446f)
 
 ### Pros
@@ -143,10 +145,10 @@ Its contents can be embedded into other platforms, simplifying the use of multip
 
 Some of the most useful integrated apps are:
 
-- Azure Single Sign-On: For Single Sign-On and user management.
-- Jira: Using the [SharePoint Connector for Jira plugin](https://appsource.microsoft.com/en-us/product/office/wa200006194?tab=overview).
-- Workday: Using the [Workday integration plugin](https://appsource.microsoft.com/en-us/product/office/WA200006742).
-- Salesforce: Using the [App integrations plugin](https://appsource.microsoft.com/en-us/product/office/WA200005180).
+- **Azure Single Sign-On:** For Single Sign-On and user management.
+- **Jira:** Using the [SharePoint Connector for Jira plugin](https://appsource.microsoft.com/en-us/product/office/wa200006194?tab=overview).
+- **Workday:** Using the [Workday integration plugin](https://appsource.microsoft.com/en-us/product/office/WA200006742).
+- **Salesforce:** Using the [App integrations plugin](https://appsource.microsoft.com/en-us/product/office/WA200005180).
 
 **✅ Templates**
 
@@ -199,6 +201,7 @@ SharePoint does not allow archiving documents directly. The only option is to cr
 ## Microsoft Loop
 
 > “Microsoft Loop is a transformative co-creation experience that brings together teams, content and tasks across your tools and devices. Loop combines a powerful and flexible canvas with portable components that move freely and stay in sync across applications — enabling teams to think, plan, and create together”.
+>
 > — [Get started with Microsoft Loop – Microsoft Support](https://support.microsoft.com/en-us/office/get-started-with-microsoft-loop-9f4d8d4f-dfc6-4518-9ef6-069408c21f0c)
 
 ### Pros
@@ -207,7 +210,7 @@ SharePoint does not allow archiving documents directly. The only option is to cr
 
 Loop components are portable content pieces like bulleted lists, checklists, numbered lists, paragraphs, tables, voting tables, and task lists. They can be shared across various 365 apps such as Outlook or Teams, allowing real-time viewing and editing. This would help in ensuring information is up to date across all platforms where they can be used.
 
-****✅ Microsoft Copilot****
+**✅ Microsoft Copilot**
 
 Copilot is an AI integrated into Microsoft applications. Its functions include summarizing a page through its key details, generating content based on prompts, brainstorming ideas, creating a how-to blueprint, and describing concepts.
 
@@ -221,10 +224,10 @@ Since Loop is created by Microsoft, it allows for synchronization and integratio
 
 Some of the most useful integrated apps are:
 
-- Azure Single Sign-On: For Single Sign-On and user management.
-- Jira: For issues tracking and project management.
-- Google Drive: For document storage and sharing.
-- Power Apps: Such as Quick Help Finder.
+- **Azure Single Sign-On:** For Single Sign-On and user management.
+- **Jira:** For tracking issues and project management.
+- **Google Drive:** For document storage and sharing.
+- **Power Apps:** Developed by Microsoft.
 
 **✅ Templates**
 
