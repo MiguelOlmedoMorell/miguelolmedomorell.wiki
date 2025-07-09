@@ -1,10 +1,10 @@
-# University Conferences
+## University Conferences
 
 - “[Un mito moderno del héroe legendario: el ascenso de Link a la divinidad](https://mythcriticism.com/programa-v/)” – Lecture given on the V Congreso Internacional de Mitocrítica, at the Universidad Complutense de Madrid.
 
 - [“The Myth of the Apocalypse: Why Do We Need the World to End?”](https://mythcriticism.com/programa-iv/) – Lecture given on the IV Congreso Internacional de Mitocrítica at the Universidad Complutense de Madrid.
 
-# Academic essays
+## Academic essays
 
 - Olmedo Morell, Miguel (2018), “[El mito de la caída en tres relatos del Ciclo Onírico de Lovecraft](https://lektu.com/l/circulo-lovecraft/circulo-de-lovecraft-no11/10952)“. Círculo de Lovecraft nº11, 2019.
 
