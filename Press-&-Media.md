@@ -1,6 +1,6 @@
-# Articles
+## Articles
 
-## Video games
+### Video games
 
 - “[Cómo jugar a Fire Emblem: guía para fans recién llegados y veteranos](https://as.com/meristation/reportajes/como-jugar-a-fire-emblem-guia-para-fans-recien-llegados-y-veteranos-r/)”. Meristation, December 2024.
 
@@ -75,7 +75,7 @@
 - “[How I Picture a Great Zelda Game Without Link](https://web.archive.org/web/20150319154853/http://www.zeldainformer.com/articles/the-legend-of-zelda-the-missing-link#.VQrv5-zP1qY). Zelda Informer, December 2013.
 
 
-## Linguistics & literature
+### Linguistics & literature
 
 - “[Software de cartografía para escritores de fantasía](http://culturamas.es/2021/11/19/software-de-cartografia-para-escritores-de-fantasia/). Culturamas, November 2021.
 
@@ -89,7 +89,7 @@
 
 - “[Trabajar de traductor y sobrevivir en el intento](https://marketingonlineparaescritores.com/trabajar-de-traductor/). Marketing online para escritores, January 2021.
 
-## Music
+### Music
 
 - “[Helloween – The Dark Ride](https://miguelolmedomorell.com/wp-content/uploads/2015/09/review_-helloween-the-dark-ride-_-bright-young-scribes.pdf). Bright Young Scribes, August 2014.
 
@@ -101,9 +101,9 @@
 
 ---
 
-# News & Reviews
+## News & Reviews
 
-## Video games
+### Video games
 
 - “[Análisis de Romancing SaGa 2: Revenge of the Seven, una masterclass de cómo hacer un remake](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-una-masterclass-de-como-hacer-un-remake-n/). Meristation, November 2024.
 
