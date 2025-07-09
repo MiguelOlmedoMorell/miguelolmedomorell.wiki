@@ -83,4 +83,4 @@ It is also meant to be an aid in **translating technical content**. If vocabular
 
 ---
 
-### ✅ If you would like to adhere to the Simplified Technical English specification, [you can request a copy of the most up-to-date issue](https://asd-ste100.org/STE_downloads.html).
+> ✅ If you would like to adhere to the Simplified Technical English specification, [you can request a copy of the most up-to-date issue](https://asd-ste100.org/STE_downloads.html).
