@@ -28,7 +28,7 @@
 
 - “[Los aspectos morales y éticos de Golden Sun](https://as.com/meristation/2021/03/21/reportajes/1616314915_572578.html). Meristation, March 2021.
 
-- “[IImpresiones de Project Triangle Strategy, la fusión entre Octopath Traveler y Final Fantasy Tactics](https://as.com/meristation/2021/02/24/avances/1614156885_184130.html). Meristation, February 2021.
+- “[Impresiones de Project Triangle Strategy, la fusión entre Octopath Traveler y Final Fantasy Tactics](https://as.com/meristation/2021/02/24/avances/1614156885_184130.html). Meristation, February 2021.
 
 - “[La relación entre Minecraft y Nintendo](https://as.com/meristation/2021/01/04/reportajes/1609744842_211768.html). Meristation, January 2021.
 
