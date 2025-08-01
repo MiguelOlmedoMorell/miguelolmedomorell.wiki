@@ -105,6 +105,8 @@
 
 ### Video games
 
+- [Los juegos exclusivos de GameCube que queremos ver de vuelta en Nintendo Switch 2](https://as.com/meristation/reportajes/los-juegos-exclusivos-de-gamecube-que-queremos-ver-de-vuelta-en-nintendo-switch-2-n/)". Meristation, June 2025.
+
 - “[Análisis de Romancing SaGa 2: Revenge of the Seven, una masterclass de cómo hacer un remake](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-una-masterclass-de-como-hacer-un-remake-n/). Meristation, November 2024.
 
 - “[El mejor spin off de la historia de los videojuegos según la redacción de MeriStation](https://as.com/meristation/reportajes/el-mejor-spin-off-de-la-historia-de-los-videojuegos-segun-la-redaccion-de-meristation-r/). Meristation, November 2024.
