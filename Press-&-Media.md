@@ -2,6 +2,8 @@
 
 ### Video games
 
+- «[Primeras impresiones de The Adventures of Elliot, una fusión entre Zelda, Mana e Ys](https://as.com/meristation/reportajes/primeras-impresiones-de-the-adventures-of-elliot-una-fusion-entre-zelda-mana-e-ys-n/)». Meristation, August 2024.
+
 - “[Cómo jugar a Fire Emblem: guía para fans recién llegados y veteranos](https://as.com/meristation/reportajes/como-jugar-a-fire-emblem-guia-para-fans-recien-llegados-y-veteranos-r/)”. Meristation, December 2024.
 
 - “[El juego, la leyenda, el mito](https://x.com/revistamanual/status/1828082513388220737), Revista Manual nº 14, August 2024.
