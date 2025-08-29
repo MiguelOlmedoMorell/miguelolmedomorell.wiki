@@ -2,7 +2,9 @@
 
 ### Video games
 
-- «[Primeras impresiones de The Adventures of Elliot, una fusión entre Zelda, Mana e Ys](https://as.com/meristation/reportajes/primeras-impresiones-de-the-adventures-of-elliot-una-fusion-entre-zelda-mana-e-ys-n/)». Meristation, August 2024.
+- "[Análisis de Romancing SaGa 2: Revenge of the Seven para Nintendo Switch 2, un clásico de culto que nos presenta su mejor cara](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-para-nintendo-switch-2-un-clasico-de-culto-que-nos-presenta-su-mejor-cara-n/)". Meristation, August 2025.
+
+- "[Primeras impresiones de The Adventures of Elliot, una fusión entre Zelda, Mana e Ys](https://as.com/meristation/reportajes/primeras-impresiones-de-the-adventures-of-elliot-una-fusion-entre-zelda-mana-e-ys-n/)". Meristation, August 2025.
 
 - “[Cómo jugar a Fire Emblem: guía para fans recién llegados y veteranos](https://as.com/meristation/reportajes/como-jugar-a-fire-emblem-guia-para-fans-recien-llegados-y-veteranos-r/)”. Meristation, December 2024.
 
