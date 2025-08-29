@@ -6,9 +6,19 @@
 
 - "[Primeras impresiones de The Adventures of Elliot, una fusión entre Zelda, Mana e Ys](https://as.com/meristation/reportajes/primeras-impresiones-de-the-adventures-of-elliot-una-fusion-entre-zelda-mana-e-ys-n/)". Meristation, August 2025.
 
+- [Los juegos exclusivos de GameCube que queremos ver de vuelta en Nintendo Switch 2](https://as.com/meristation/reportajes/los-juegos-exclusivos-de-gamecube-que-queremos-ver-de-vuelta-en-nintendo-switch-2-n/)". Meristation, June 2025.
+
 - “[Cómo jugar a Fire Emblem: guía para fans recién llegados y veteranos](https://as.com/meristation/reportajes/como-jugar-a-fire-emblem-guia-para-fans-recien-llegados-y-veteranos-r/)”. Meristation, December 2024.
 
+- “[Análisis de Romancing SaGa 2: Revenge of the Seven, una masterclass de cómo hacer un remake](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-una-masterclass-de-como-hacer-un-remake-n/). Meristation, November 2024.
+
+- “[El mejor spin off de la historia de los videojuegos según la redacción de MeriStation](https://as.com/meristation/reportajes/el-mejor-spin-off-de-la-historia-de-los-videojuegos-segun-la-redaccion-de-meristation-r/). Meristation, November 2024.
+
+- “[Los remakes de videojuegos con los que sueña la redacción de MeriStation](https://as.com/meristation/reportajes/los-remakes-de-videojuegos-con-los-que-suena-la-redaccion-de-meristation-n/). Meristation, October 2024.
+
 - “[El juego, la leyenda, el mito](https://x.com/revistamanual/status/1828082513388220737), Revista Manual nº 14, August 2024.
+
+- “[Persona 4 Arena Ultimax, análisis Nintendo Switch; un grande de la lucha plenamente vigente](https://as.com/meristation/2022/04/02/analisis/1648888126_415045.html). Meristation, April 2022.
 
 - “[La carrera musical de Motoi Sakuraba](https://twitter.com/revistamanual/status/1483803239795634186)”, Revista Manual nº 9, March 2022.
 
@@ -20,11 +30,29 @@
 
 - “[Las distopías de Tales of Arise: una historia de opresión, política y venganza](https://as.com/meristation/2022/02/07/reportajes/1644225009_925914.html). Meristation, February 2022.
 
+- “[Rune Factory 5, Análisis. La vida tranquila en el campo](https://as.com/meristation/2022/03/24/analisis/1648114630_974110.html). Meristation, February 2022.
+
+- “[Space Party, un juego de fiesta de altura](https://as.com/meristation/2022/02/20/analisis/1645345975_065505.html). Meristation, February 2022.
+
+- “[Tales of Arise, análisis. Un puente entre el pasado y el futuro](https://as.com/meristation/2021/09/08/analisis/1631109503_162808.html). Meristation, September 2021.
+
 - “[El fin de Weyard: El apocalipsis en Golden Sun](https://as.com/meristation/2021/08/04/reportajes/1628032850_858758.html). Meristation, August 2021.
+
+- “[Tetris Effect: Connected, análisis PC. Único, bonito, eterno](https://as.com/meristation/2021/08/29/analisis/1630222736_311826.html). Meristation, August 2021.
 
 - “[Artesanos españoles de los videojuegos. Arte para dar nueva vida a los clásicos](https://as.com/meristation/2021/07/28/reportajes/1627465021_257631.html). MeriStation, July 2021.
 
+- “[Warhammer Age of Sigmar: Storm Ground, análisis PC. Entre dos mundos](https://as.com/meristation/2021/07/29/analisis/1627570655_335502.html). Meristation, July 2021.
+
+- “[Disgaea 6, análisis Switch. Muerte al dios de la destrucción](https://as.com/meristation/2021/07/13/analisis/1626169591_382055.html). Meristation, July 2021.
+
+- “[Legend of Mana, análisis. Un RPG con el que soñar](https://as.com/meristation/2021/06/27/analisis/1624781048_612182.html). Meristation, June 2021.
+
 - “[25 años de Tales of, una saga inquieta y en constante reinvención](https://as.com/meristation/2021/05/25/reportajes/1621937681_766295.html). Meristation, May 2021.
+
+- “[SaGa Frontier Remastered, análisis PS4. Un JRPG diferente](https://as.com/meristation/2021/05/15/analisis/1621068294_832781.html). Meristation, May 2021.
+
+- “[Ys Origin: Análisis Switch. Aroma a vieja escuela](https://as.com/meristation/2021/05/08/analisis/1620455939_986703.html). Meristation, May 2021.
 
 - “[Los 7 mejores animes para ver en Amazon Prime Video (2021)](https://as.com/meristation/2021/05/02/reportajes/1619939316_010182.html). Meristation, May 2021.
 
@@ -36,6 +64,8 @@
 
 - “[La relación entre Minecraft y Nintendo](https://as.com/meristation/2021/01/04/reportajes/1609744842_211768.html). Meristation, January 2021.
 
+- “[Nickelodeon Kart Racers 2 Grand Prix, análisis Nintendo Switch](https://as.com/meristation/2020/12/01/analisis/1606861013_258578.html). Meristation, December 2020.
+
 - “[La historia de Ys, una saga más antigua que Final Fantasy](https://as.com/meristation/2020/10/17/reportajes/1602917136_992068.html). Meristation, October 2020.
 
 - “[Xenoblade Chronicles 2: Un mundo realmente abierto](https://as.com/meristation/2020/08/03/reportajes/1596441570_794695.html). Meristation, May 2020.
@@ -43,6 +73,8 @@
 - “[El secreto del éxito de Animal Crossing: New Horizons](https://as.com/meristation/2020/05/25/reportajes/1590403121_959272.html). Meristation, May 2020.
 
 - “[El mundo mágico de Trials of Mana, una joya desconocida en occidente](https://as.com/meristation/2020/04/20/reportajes/1587369475_223496.html). MeriStation, April 2020.
+
+- “[Romancing SaGa 3, análisis](https://as.com/meristation/2020/01/08/analisis/1578464562_462230.html). Meristation, January 2020.
 
 - “[Por qué Golden Sun se niega a morir](https://as.com/meristation/2019/05/01/reportajes/1556698511_000485.html). Meristation, May 2019.
 
@@ -109,39 +141,7 @@
 
 ### Video games
 
-- [Los juegos exclusivos de GameCube que queremos ver de vuelta en Nintendo Switch 2](https://as.com/meristation/reportajes/los-juegos-exclusivos-de-gamecube-que-queremos-ver-de-vuelta-en-nintendo-switch-2-n/)". Meristation, June 2025.
-
-- “[Análisis de Romancing SaGa 2: Revenge of the Seven, una masterclass de cómo hacer un remake](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-una-masterclass-de-como-hacer-un-remake-n/). Meristation, November 2024.
-
-- “[El mejor spin off de la historia de los videojuegos según la redacción de MeriStation](https://as.com/meristation/reportajes/el-mejor-spin-off-de-la-historia-de-los-videojuegos-segun-la-redaccion-de-meristation-r/). Meristation, November 2024.
-
-- “[Los remakes de videojuegos con los que sueña la redacción de MeriStation](https://as.com/meristation/reportajes/los-remakes-de-videojuegos-con-los-que-suena-la-redaccion-de-meristation-n/). Meristation, October 2024.
-
-- “[Persona 4 Arena Ultimax, análisis Nintendo Switch; un grande de la lucha plenamente vigente](https://as.com/meristation/2022/04/02/analisis/1648888126_415045.html). Meristation, April 2022.
-
-- “[Rune Factory 5, Análisis. La vida tranquila en el campo](https://as.com/meristation/2022/03/24/analisis/1648114630_974110.html). Meristation, February 2022.
-
-- “[Space Party, un juego de fiesta de altura](https://as.com/meristation/2022/02/20/analisis/1645345975_065505.html). Meristation, February 2022.
-
-- “[Tales of Arise, análisis. Un puente entre el pasado y el futuro](https://as.com/meristation/2021/09/08/analisis/1631109503_162808.html). Meristation, September 2021.
-
-- “[Tetris Effect: Connected, análisis PC. Único, bonito, eterno](https://as.com/meristation/2021/08/29/analisis/1630222736_311826.html). Meristation, August 2021.
-
-- “[Warhammer Age of Sigmar: Storm Ground, análisis PC. Entre dos mundos](https://as.com/meristation/2021/07/29/analisis/1627570655_335502.html). Meristation, July 2021.
-
-- “[Disgaea 6, análisis Switch. Muerte al dios de la destrucción](https://as.com/meristation/2021/07/13/analisis/1626169591_382055.html). Meristation, July 2021.
-
-- “[Legend of Mana, análisis. Un RPG con el que soñar](https://as.com/meristation/2021/06/27/analisis/1624781048_612182.html). Meristation, June 2021.
-
-- “[SaGa Frontier Remastered, análisis PS4. Un JRPG diferente](https://as.com/meristation/2021/05/15/analisis/1621068294_832781.html). Meristation, May 2021.
-
-- “[Ys Origin: Análisis Switch. Aroma a vieja escuela](https://as.com/meristation/2021/05/08/analisis/1620455939_986703.html). Meristation, May 2021.
-
-- “[Nickelodeon Kart Racers 2 Grand Prix, análisis Nintendo Switch](https://as.com/meristation/2020/12/01/analisis/1606861013_258578.html). Meristation, December 2020.
-
-- “[Romancing SaGa 3, análisis](https://as.com/meristation/2020/01/08/analisis/1578464562_462230.html). Meristation, January 2020.
-
-- “[V entas semanales en Japón de Nintendo Switch (20-26 de julio)](https://nintenduo.com/ventas-semanales-en-japon-de-nintendo-switch-20-26-de-julio/). Nintendúo, July 2020.
+- “[Ventas semanales en Japón de Nintendo Switch (20-26 de julio)](https://nintenduo.com/ventas-semanales-en-japon-de-nintendo-switch-20-26-de-julio/). Nintendúo, July 2020.
 
 - “[Posibles futuras novedades de Animal Crossing: New Horizons](https://nintenduo.com/posibles-futuras-novedades-de-animal-crossing-new-horizons/). Nintendúo, July 2020.
 
