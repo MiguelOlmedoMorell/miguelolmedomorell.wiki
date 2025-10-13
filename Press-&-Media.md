@@ -2,6 +2,8 @@
 
 ### Video games
 
+- "[Análisis de Super Robot Wars Y, un Fire Emblem de mechas que se queda corto](https://as.com/meristation/analisis/analisis-de-super-robot-wars-y-un-fire-emblem-de-mechas-que-se-queda-corto-n/)". Meristation, October 2025.
+
 - "[Análisis de Romancing SaGa 2: Revenge of the Seven para Nintendo Switch 2, un clásico de culto que nos presenta su mejor cara](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-para-nintendo-switch-2-un-clasico-de-culto-que-nos-presenta-su-mejor-cara-n/)". Meristation, August 2025.
 
 - "[Primeras impresiones de The Adventures of Elliot, una fusión entre Zelda, Mana e Ys](https://as.com/meristation/reportajes/primeras-impresiones-de-the-adventures-of-elliot-una-fusion-entre-zelda-mana-e-ys-n/)". Meristation, August 2025.
