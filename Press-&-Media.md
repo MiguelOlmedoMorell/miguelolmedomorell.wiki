@@ -2,6 +2,8 @@
 
 ### Video games
 
+- "[Análisis de Octopath Traveler 0, un cambio de dirección en la saga](https://as.com/meristation/analisis/analisis-de-octopath-traveler-0-para-nintendo-switch-2-un-cambio-de-direccion-en-la-saga-f202512-n/)". Meristation, December 2025.
+
 - "[Análisis de Super Robot Wars Y, un Fire Emblem de mechas que se queda corto](https://as.com/meristation/analisis/analisis-de-super-robot-wars-y-un-fire-emblem-de-mechas-que-se-queda-corto-n/)". Meristation, October 2025.
 
 - "[Análisis de Romancing SaGa 2: Revenge of the Seven para Nintendo Switch 2, un clásico de culto que nos presenta su mejor cara](https://as.com/meristation/analisis/analisis-de-romancing-saga-2-revenge-of-the-seven-para-nintendo-switch-2-un-clasico-de-culto-que-nos-presenta-su-mejor-cara-n/)". Meristation, August 2025.
